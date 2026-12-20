@@ -1,16 +1,13 @@
-## Hi there 👋
+# Greetings, I'm WarsawCorgi
 
-<!--
-**WarsawCorgi/WarsawCorgi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Product engineer · learning Dutch
 
-Here are some ideas to get you started:
+Hello world! Database engineer · tabletop RPGs · TypeScript, React & Node.js 🌙 🔥
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Beyond code:** Enjoys espresso and gardening. Will happily debate editor themes.
+
+**Tech I use:** Haskell, TypeScript, React & Node.js, C & Linux, JavaScript & Node.js, Go & Docker
+
+**Currently:** Building a side project that keeps growing; Exploring CLI design.
+
+**Quick intro:** Product engineer · Haskell.
